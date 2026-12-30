@@ -2337,8 +2337,8 @@ packages:
     resolution: {integrity: sha512-TUuzu8CchbCd2cXd0pYJSXvDBsEVX3wpZu4iOpdLrXLbYbvCDKhdjDyOyC7vo14qQRE9J6Z0AL2hfX08H+fh3A==}
     engines: {node: '>=18'}
 
-  '@grpc/grpc-js@1.14.5':
-    resolution: {integrity: sha512-7VZM+SVdEcUUqSQeNI3zM8Qs/BhQKZndPo2h5VkYkAM8Iz0wJIa8mKV5ekQGqG8UUsnkQ0NMxIxwkIHYvj0qOw==}
+  '@grpc/grpc-js@1.14.7':
+    resolution: {integrity: sha512-W4W/fcBMGRVtG6dW2c7cw2mnpS3hvbBd+oQXjh2iYFTZDk1JJmcNqkM5KSaPubQpamlUUurrlb7G1s9NJeERmQ==}
     engines: {node: '>=12.10.0'}
 
   '@grpc/proto-loader@0.7.15':
@@ -11854,7 +11854,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@grpc/grpc-js@1.14.5':
+  '@grpc/grpc-js@1.14.7':
     dependencies:
       '@grpc/proto-loader': 0.8.1
       '@js-sdsl/ordered-map': 4.4.2
@@ -15116,7 +15116,7 @@ snapshots:
       '@azure/keyvault-secrets': 4.11.2(supports-color@7.2.0)
       '@faker-js/faker': 10.6.0
       '@google-cloud/secret-manager': 6.3.0(supports-color@7.2.0)
-      '@grpc/grpc-js': 1.14.5
+      '@grpc/grpc-js': 1.14.7
       '@grpc/proto-loader': 0.7.15
       '@smithy/node-http-handler': 4.5.3
       '@types/qs': 6.15.1
@@ -15125,7 +15125,7 @@ snapshots:
       debug: 4.4.3(supports-color@7.2.0)
       google-auth-library: 10.5.0(supports-color@7.2.0)
       google-protobuf: 4.0.2
-      grpc-js-reflection-client: 1.4.1(@grpc/grpc-js@1.14.5)
+      grpc-js-reflection-client: 1.4.1(@grpc/grpc-js@1.14.7)
       http-proxy-agent: 7.0.2(supports-color@7.2.0)
       https-proxy-agent: 7.0.6(supports-color@7.2.0)
       is-ip: 5.0.1
@@ -17009,7 +17009,7 @@ snapshots:
 
   google-gax@5.0.8(supports-color@7.2.0):
     dependencies:
-      '@grpc/grpc-js': 1.14.5
+      '@grpc/grpc-js': 1.14.7
       '@grpc/proto-loader': 0.8.1
       duplexify: 4.1.3
       google-auth-library: 10.5.0(supports-color@7.2.0)
@@ -17033,9 +17033,9 @@ snapshots:
 
   graceful-fs@4.2.11: {}
 
-  grpc-js-reflection-client@1.4.1(@grpc/grpc-js@1.14.5):
+  grpc-js-reflection-client@1.4.1(@grpc/grpc-js@1.14.7):
     dependencies:
-      '@grpc/grpc-js': 1.14.5
+      '@grpc/grpc-js': 1.14.7
       google-protobuf: 4.0.2
       lodash: 4.18.1
       protobufjs: 8.8.0
